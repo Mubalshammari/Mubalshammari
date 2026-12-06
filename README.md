@@ -23,6 +23,14 @@ To try it, open the downloaded HTML file in a browser, choose **Preview account*
 
 **Technologies** · React, Electron, Supabase and PostgreSQL
 
+## Kuwait Company Atlas
+
+An Arabic and English dashboard for The Avenues Kuwait. Pick two reporting dates to see how occupancy changed, then open the page in Mabanee’s investor presentation that backs up each figure. The Windows and macOS apps include the same data for offline use.
+
+**[Try the dashboard](https://mubalshammari.github.io/kuwait-company-atlas/?lang=en)** · **[افتحه بالعربي](https://mubalshammari.github.io/kuwait-company-atlas/?lang=ar)** · **[Source and desktop downloads](https://github.com/Mubalshammari/kuwait-company-atlas#readme)**
+
+[![The Arabic dashboard shows the occupancy rate at The Avenues Kuwait, the reporting date and the trend across seven periods.](https://raw.githubusercontent.com/Mubalshammari/kuwait-company-atlas/main/docs/screenshots/desktop.webp)](https://mubalshammari.github.io/kuwait-company-atlas/?lang=ar)
+
 ## Face Recognition Attendance System
 
 **Graduation project · Kuwait College of Science and Technology**
